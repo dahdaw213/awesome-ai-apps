@@ -9,7 +9,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
   <img alt="Last commit" src="https://img.shields.io/github/last-commit/hasitpbhatt/awesome-ai-apps?style=for-the-badge&logo=git&logoColor=white&color=0EA5E9">
 </p>
 
-**Total: 172 AI apps across 11 categories**
+**Total: 173 AI apps across 11 categories**
 
 ## Contents
 
@@ -150,6 +150,7 @@ A curated list of the best AI applications and tools, organized by category. Upd
 - **[VEED](https://www.veed.io/)**: Browser-based AI video editor for captions and repurposing.
 - **[videos.social](https://videos.social/)**: Turns blogs, PDFs, and prompts into editable faceless videos.
 - **[VideoTranslator AI](https://videotranslatorai.com/)**: Translates and dubs videos across 18 languages with BGM preservation, side-by-side subtitle timeline editing, 1080p MP4/SRT/VTT export, and a free 30-second preview.
+- **[VidTidy](https://vidtidy.cn/)**: Freemium AI cleanup for your own/authorized media — subtitle/watermark erase, HD enhance, transcript extraction, AI image/video forgery-trace checks, old-photo restoration and ID-photo background change; 50 free credits on signup.
 
 ## AI Audio & Voice
 
